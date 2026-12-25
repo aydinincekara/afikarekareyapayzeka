@@ -36,3 +36,6 @@ const PIN = '1234'; satırını bul, tırnak içini değiştir, kaydet.
 1. GitHub'da yeni bir depo aç, bu klasörün içindekilerin hepsini yükle.
 2. Settings > Pages > Branch: main, klasör: / (root) seç, Save de.
 3. Birkaç dakika sonra çıkan https adresini öğrencilere ver.
+
+AFİ ADI HAKKINDA
+afi, bu eğitim projelerinin ve maskot robotunun adıdır. Bu proje ücretsiz bir eğitim çalışmasıdır, ticari amaç taşımaz. Benzer adlı firma ve markalarla bağlantısı yoktur.
