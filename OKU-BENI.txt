@@ -1,0 +1,38 @@
+afi Kare Kare Yapay Zekâ 4.0
+
+AÇMAK
+Önce zip dosyasını bir klasöre çıkar, sonra index.html dosyasına çift tıkla.
+Zip'in içinden açma: yanındaki klasörleri bulamaz.
+İnternet gerekmez (videolar ve dış araçlar hariç).
+En iyi Chrome ya da Edge ile çalışır.
+gorsel ve lib klasörleri index.html ile yan yana kalsın: ders resimleri ile
+poz, yüz, el ve nesne tanıyan modeller orada durur.
+
+NE NEREDE
+Sınıf düğmeleri (5, 6, 7, 8, Lise): o sınıfın dersleri.
+Konular: her dersin okunacak anlatımı ve küçük sınavı; içinde arama yapılır.
+Laboratuvar: 42 yapay zekâ uygulaması.
+Öğretmen: ders notları, videolar, araçlar.
+
+DERSTE
+Sağ ok tuşu (ya da İleri) her basışta tek bir şey açar, sol ok geri alır.
+Alttaki şeritten istediğin kareye geçersin.
+"Ders notu" düğmesi o karenin öğretmen notunu PIN ile açar.
+
+KAMERA VE MİKROFON
+İzin sorarsa "İzin ver" de. Görüntü ve ses bu bilgisayardan çıkmaz, kaydedilmez.
+İlk açılışta model yüklenirken birkaç saniye bekle.
+Poz uygulamasında üç adım geri çekilin, bütün beden görünsün.
+Yüz tanıma uygulamasını öğrenci yüzüyle değil, öğretmenin kendisiyle ya da
+sayfadaki örnek yüzlerle göster.
+Kamera olmadan da her uygulamanın bir yolu vardır: örnek resim, kukla ya da fare.
+
+ÖĞRETMEN SAYFASI
+PIN: 1234
+Değiştirmek için index.html dosyasını Not Defteri ile aç,
+const PIN = '1234'; satırını bul, tırnak içini değiştir, kaydet.
+
+İNTERNETE KOYMAK (GitHub Pages)
+1. GitHub'da yeni bir depo aç, bu klasörün içindekilerin hepsini yükle.
+2. Settings > Pages > Branch: main, klasör: / (root) seç, Save de.
+3. Birkaç dakika sonra çıkan https adresini öğrencilere ver.
